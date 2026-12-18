@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huyingjian853.github.io/kegao-power/sitemap.xml
